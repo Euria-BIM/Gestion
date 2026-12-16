@@ -28,9 +28,9 @@
 |---|---|---|---|---|
 | [01](jornadas/01-fundamentos-pm-19650/README.md) | Fundamentos: gestión de proyectos + gestión de la información | ISO 19650-1, PMBOK® 6 | Mapa de partes y matriz de responsabilidades | — |
 | [02](jornadas/02-requisitos-de-informacion/README.md) | Requisitos de información del cliente | ISO 19650-1 / -2 (5.1–5.2) | OIR → PIR → AIR → EIR del caso | Plannerly |
-| [03](jornadas/03-licitacion-y-plan-de-ejecucion/README.md) | Licitación, BEP y planes de entrega | ISO 19650-2 (5.3–5.5) | BEP previo, TIDP y MIDP | Plannerly |
-| [04](jornadas/04-cde-y-flujos-openbim/README.md) | Entorno común de datos y flujos openBIM | ISO 19650-1 (12), -2 (5.6–5.7) | Flujo de estados del CDE, reglas IDS e incidencias BCF | VDC Stack |
-| [05](jornadas/05-control-entrega-y-cierre/README.md) | Control, seguridad, operación y cierre | ISO 19650-2 (5.8), -3, -5, -6 | Informe de control y lecciones aprendidas | VDC Stack |
+| [03](jornadas/03-licitacion-y-plan-de-ejecucion/README.md) | Licitación, BEP y planes de entrega | ISO 19650-2 (5.3–5.5) | BEP previo, TIDP y MIDP | Plannerly · VDC Stack (BEP Builder) |
+| [04](jornadas/04-cde-y-flujos-openbim/README.md) | Entorno común de datos y flujos openBIM | ISO 19650-1 (12), -2 (5.6–5.7) | Flujo de estados del CDE, reglas IDS e incidencias BCF | Visor IFC abierto |
+| [05](jornadas/05-control-entrega-y-cierre/README.md) | Control, seguridad, operación y cierre | ISO 19650-2 (5.8), -3, -5, -6 | Informe de control y lecciones aprendidas | Plannerly |
 
 ## Estructura del repositorio
 

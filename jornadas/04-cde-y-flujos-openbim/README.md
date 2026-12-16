@@ -1,6 +1,6 @@
 # Jornada 04 · Entorno común de datos y flujos openBIM
 
-**Duración:** 3 h · **Normas:** ISO 19650-1 (12) · ISO 19650-2 (5.6 y 5.7) · **Herramienta:** VDC Stack · **Entregable:** flujo de estados del CDE, reglas IDS e incidencias BCF
+**Duración:** 3 h · **Normas:** ISO 19650-1 (12) · ISO 19650-2 (5.6 y 5.7) · **Herramienta:** visor IFC abierto · **Entregable:** flujo de estados del CDE, reglas IDS e incidencias BCF
 
 > **Idea clave:** sin ser modelador puedes **verificar, comentar y aprobar** modelos IFC si sabes qué pedir (IDS) y cómo reportar (BCF).
 
@@ -18,7 +18,7 @@
 | 2 | 35 | Teoría | CDE, estados, códigos de idoneidad y revisión; IFC, IDS y BCF en el flujo de aprobación |
 | — | 10 | Pausa | |
 | 3 | 40 | **Práctica** | Diseñar el flujo de estados y la nomenclatura del caso |
-| 4 | 60 | **Práctica** | En VDC Stack o un visor IFC abierto: cargar IFC, verificar con IDS, crear y asignar incidencias BCF |
+| 4 | 60 | **Práctica** | En un visor IFC abierto: cargar IFC, verificar con IDS, crear y asignar incidencias BCF |
 | 5 | 25 | Cierre | Revisión y aprobación de un contenedor: ¿pasa a publicado? |
 
 ## Práctica

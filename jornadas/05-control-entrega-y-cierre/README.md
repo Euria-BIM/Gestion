@@ -1,6 +1,6 @@
 # Jornada 05 · Control, seguridad, operación y cierre
 
-**Duración:** 3 h · **Normas:** ISO 19650-2 (5.8) · ISO 19650-3 · ISO 19650-5 · ISO 19650-6 · **Herramienta:** VDC Stack · **Entregable:** informe de control y lecciones aprendidas
+**Duración:** 3 h · **Normas:** ISO 19650-2 (5.8) · ISO 19650-3 · ISO 19650-5 · ISO 19650-6 · **Herramienta:** Plannerly · **Entregable:** informe de control y lecciones aprendidas
 
 > **Idea clave:** el proyecto termina, el activo no. La información entregada debe servir para **operar, mantener y proteger** la infraestructura.
 

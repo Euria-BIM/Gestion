@@ -33,8 +33,9 @@
 
 | Uso | Herramienta | Formato de intercambio abierto |
 |---|---|---|
-| Planificación de requisitos | Plannerly | |
-| Revisión y coordinación | VDC Stack | IFC · BCF |
+| Elaboración del BEP | VDC Stack (BEP Builder) | |
+| Planificación de requisitos y entregables | Plannerly | |
+| Revisión y coordinación | Visor IFC abierto | IFC · BCF |
 | Verificación | | IDS |
 
 ## 7. Evaluación de capacidad y aptitud

@@ -33,4 +33,4 @@ Documentación: [technical.buildingsmart.org](https://technical.buildingsmart.or
 ## Herramientas del curso
 
 - [Plannerly](https://plannerly.com) · Planificación de requisitos, BEP y entregables
-- VDC Stack · Coordinación y control del proyecto (alcance de uso por confirmar con el proveedor)
+- [VDC Stack](https://vdcstack.io/) · BEP Builder: elaboración del plan de ejecución BIM

@@ -1,6 +1,6 @@
 # Jornada 03 · Licitación, plan de ejecución BIM y planes de entrega
 
-**Duración:** 3 h · **Normas:** ISO 19650-2 (5.3, 5.4 y 5.5) · **Herramienta:** Plannerly · **Entregable:** BEP previo, TIDP y MIDP
+**Duración:** 3 h · **Normas:** ISO 19650-2 (5.3, 5.4 y 5.5) · **Herramientas:** VDC Stack (BEP Builder) · Plannerly · **Entregable:** BEP previo, TIDP y MIDP
 
 > **Idea clave:** el **BEP** es la respuesta del equipo de desarrollo a los EIR; el **MIDP** es su compromiso de entrega con fechas.
 
@@ -17,8 +17,8 @@
 | 1 | 10 | Repaso | EIR de la jornada 02 |
 | 2 | 35 | Teoría | Presentación de ofertas, adjudicación y movilización; BEP, TIDP y MIDP |
 | — | 10 | Pausa | |
-| 3 | 45 | **Práctica** | BEP previo del caso en Plannerly |
-| 4 | 50 | **Práctica** | TIDP por equipo y consolidación del MIDP |
+| 3 | 45 | **Práctica** | BEP previo del caso con el BEP Builder de VDC Stack |
+| 4 | 50 | **Práctica** | TIDP por equipo y consolidación del MIDP en Plannerly |
 | 5 | 30 | Juego de rol | La administración evalúa las ofertas: matriz de evaluación y retroalimentación |
 
 ## Práctica
