@@ -1,0 +1,4 @@
+id,descripcion_riesgo,categoria,probabilidad_1a5,impacto_1a5,puntuacion,respuesta,accion,responsable,fecha_revision,estado
+R01,,Entrega de información,,,,Mitigar,,,AAAA-MM-DD,Abierto
+R02,,Seguridad de la información (ISO 19650-5),,,,Evitar,,,AAAA-MM-DD,Abierto
+R03,,Seguridad y salud (ISO 19650-6),,,,Mitigar,,,AAAA-MM-DD,Abierto
