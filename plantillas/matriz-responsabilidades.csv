@@ -1,0 +1,13 @@
+id,tarea_gestion_informacion,referencia_iso,adjudicador,adjudicatario_principal,adjudicatario,observaciones
+T01,Establecer los requisitos de información del proyecto (PIR),ISO 19650-2 5.1,R,C,,
+T02,Establecer los hitos de entrega de información,ISO 19650-2 5.1,R,C,,
+T03,Establecer el estándar de información del proyecto,ISO 19650-2 5.1,R,C,C,
+T04,Establecer los métodos y procedimientos de producción,ISO 19650-2 5.1,R,C,C,
+T05,Implementar el CDE del proyecto,ISO 19650-2 5.1,R,I,I,
+T06,Establecer los requisitos de intercambio de información (EIR),ISO 19650-2 5.2,R,C,,
+T07,Elaborar el BEP previo a la adjudicación,ISO 19650-2 5.3,I,R,C,
+T08,Elaborar los TIDP,ISO 19650-2 5.4,I,A,R,
+T09,Consolidar el MIDP,ISO 19650-2 5.4,I,R,C,
+T10,Verificar y validar los contenedores de información,ISO 19650-2 5.6,,R,C,
+T11,Aceptar el modelo de información,ISO 19650-2 5.7,R,C,,
+T12,Archivar el PIM y registrar lecciones aprendidas,ISO 19650-2 5.8,R,C,C,

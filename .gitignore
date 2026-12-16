@@ -1,0 +1,11 @@
+# Normas con derechos de autor: NO publicar en este repositorio público
+normas/
+*ISO*19650*.pdf
+*ISO*19650*.PDF
+*PMBOK*.pdf
+*PMBOK*.PDF
+
+# Sistema
+.DS_Store
+Thumbs.db
+~$*
